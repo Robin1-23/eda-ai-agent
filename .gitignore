@@ -1,0 +1,10 @@
+# ignore environment files
+.env
+venv/
+__pycache__/
+
+# ignore chainlit cache
+.chainlit/
+
+# OS files
+.DS_Store
